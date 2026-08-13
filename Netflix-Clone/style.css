@@ -1,0 +1,164 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+/* Hero */
+
+.hero {
+    height: 500px;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    background-image: url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+/* Movies */
+
+.movies {
+    padding: 20px 40px;
+}
+
+.movies h2 {
+    font-size: 24px;
+}
+
+.movie-row {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.movie-card {
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.movie-card img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.movie-card img:hover {
+    transform: scale(1.08);
+}
+header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: black;
+}
+.movie-card img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.movie-card img:hover {
+    transform: scale(1.08);
+}
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: black;
+    color: #888;
+}
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    header button {
+        padding: 8px 12px;
+    }
+
+    .hero {
+        height: 400px;
+        padding-left: 25px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        max-width: 350px;
+    }
+
+    .movie-card img {
+        width: 140px;
+        height: 210px;
+    }
+
+    .movies {
+        padding: 20px;
+    }
+}
